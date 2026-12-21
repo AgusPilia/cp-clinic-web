@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celeste Pilia · CP Clinic en San Vicente</title>
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+<meta name="description" content="Conocé los tratamientos de odontología, medicina estética y nutrición de CP Clinic en San Vicente.">
+<style>
+:root{--cafe:#654537;--tinta:#49352d;--arena:#faf6ee;--linea:#dbcec1;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--arena);color:var(--tinta);font:clamp(15px,1.15vw,18px)/1.6 Arial,sans-serif}
+a,button{color:inherit;text-underline-offset:.3em}
+button,select,textarea{font:inherit}
+a:hover,summary:hover{color:#955d42}
+:focus-visible{outline:3px solid #bc8059;outline-offset:4px}
+header,nav,.marca,.acciones,.areas,footer,summary{display:flex;align-items:center}
+header,footer{padding:1.1vw 5%;justify-content:space-between;border-bottom:1px solid var(--linea);position:relative}
+header a,.areas a{text-decoration:none}
+.marca{font:clamp(22px,2vw,34px) Georgia,serif;letter-spacing:-.04em;gap:.4em;white-space:nowrap}
+.marca img{width:clamp(54px,5.6vw,96px);mix-blend-mode:multiply}
+nav{gap:3vw}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:1.2em;background:var(--cafe);color:white;border:0;border-radius:4em;padding:1em 1.75em;text-decoration:none;cursor:pointer;line-height:1.35}
+.boton:hover{background:#462e24;color:white}
+#menu{display:none}
+.portada,.doble{display:grid;grid-template-columns:52% 48%}
+.portada{min-height:43vw}
+.texto{align-self:center;padding:5vw 3vw 5vw 6vw}
+.foto{position:relative}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.etiqueta{font-size:.82em;letter-spacing:.18em;text-transform:uppercase}
+h1,h2,h3{font:normal 5.8vw/.99 'Times New Roman',serif;letter-spacing:-.052em;margin:.38em 0}
+i{color:#92664e}
+p{max-width:39em;margin:0 0 1.5em}
+.portada p{font-size:1.28em;max-width:34vw}
+.acciones{gap:2em;flex-wrap:wrap}
+.areas{background:white;padding:3vw 5%}
+.areas a{flex:1;padding:0 2vw;border-left:1px solid var(--linea);font:2vw Georgia,serif}
+.areas a:first-child{border:0}
+.areas a:after{content:'↗';float:right;font:.8em Arial}
+.bloque{padding:7vw 7%;display:grid;grid-template-columns:39% 55%;justify-content:space-between}
+h2{font-size:clamp(42px,4.35vw,88px);margin-bottom:.55em}
+h3{font-size:1.75em;letter-spacing:-.03em}
+details{border-top:1px solid var(--linea);scroll-margin-top:6vw}
+details:last-child{border-bottom:1px solid var(--linea)}
+summary{font:clamp(21px,1.85vw,36px) Georgia,serif;cursor:pointer;gap:1em;padding:1em 0;letter-spacing:-.025em}
+summary::-webkit-details-marker{display:none}
+summary:after{margin-left:auto;content:'+';font:24px Arial}
+details[open] summary:after{content:'−'}
+details[open]{padding-bottom:1.65em}
+details p{margin-bottom:.8em}
+#equipo{background:#efe5da}
+#equipo{grid-template-columns:44% 56%;align-items:center}
+#equipo .texto{padding:5vw 4vw 5vw 6vw}
+.grupo{display:block;width:100%;height:auto}
+.espacios{grid-column:1/-1;min-width:0;margin-top:4vw}
+.pista{height:min(39vw,600px);overflow:hidden;position:relative;touch-action:pan-y pinch-zoom}
+.pista img{position:absolute;left:50%;height:100%;width:auto;max-width:100%;object-fit:contain;transform:translateX(-50%);opacity:0;pointer-events:none}
+.pista img:first-child{opacity:1}
+.pista.animada img{transition:transform .72s ease,opacity .55s ease}
+.controles{display:flex;align-items:center;justify-content:center;gap:1em;margin-top:1.3em;font-variant-numeric:tabular-nums}
+.controles button{background:transparent;border:1px solid var(--linea);border-radius:50px;min-width:46px;height:46px;cursor:pointer;font-size:20px}
+.controles button:hover{background:var(--arena)}
+.controles #pausa{font-size:14px;min-width:105px}
+@media(prefers-reduced-motion:reduce){.pista.animada img{transition:none}}
+#consultorio{background:#fffdf9}
+#contacto{background:#49352d;color:#fff9ef}
+#contacto i{color:#efc5aa}
+label{display:block;margin-bottom:.6em}
+select,textarea{display:block;width:100%;border:1px solid #b79d8e;border-radius:8px;padding:.85em;background:#fffbf5;color:var(--tinta);margin-bottom:1.2em}
+textarea{resize:vertical}
+#contacto .boton{background:#f5deca;color:#432b20}
+#contacto .boton:hover{background:white}
+#estado{margin:.8em 0 0;font-size:.9em;min-height:1.6em}
+#redes{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.4em;padding:clamp(36px,4vw,80px) 7%;background:#efe5da}
+#redes h2{margin:0;font-size:clamp(32px,3.3vw,64px);line-height:1.1}
+#redes .enlaces-sociales{display:flex;gap:1em;flex-wrap:wrap}
+#redes a{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:48px;padding:.7em 1.3em;border:1px solid #ad9080;border-radius:3em;text-decoration:none;color:var(--cafe)}
+#redes a:hover,#redes a:focus-visible{background:var(--cafe);color:white}
+#redes svg{width:22px;height:22px;flex:none}
+@media(max-width:520px){
+  #redes{justify-content:center;text-align:center;padding-inline:4%}
+  #redes .enlaces-sociales{gap:.65em;justify-content:center}
+  #redes a{padding:.65em .85em;font-size:14px}
+}
+footer{padding-block:2em;gap:1em;flex-wrap:wrap;font-size:.88em}
+@media(max-width:950px){
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--arena);padding:1.4em 6%;box-shadow:0 14px 20px #432b2014;z-index:2}
+nav.abierto{display:grid;gap:1.25em}
+#menu{display:block;background:none;border:0;font-size:24px;cursor:pointer;padding:.3em}
+header .boton{margin-left:auto;margin-right:2vw}
+.acciones{gap:1.1em;font-size:14px}
+.portada p{font-size:1.1em;max-width:100%}
+#equipo{grid-template-columns:100%}#equipo .texto{padding:7vw 6%}
+}
+@media(max-width:760px){
+header{padding:10px 4%}
+.marca{font-size:clamp(16px,5vw,23px);gap:.2em}
+.marca img{width:12vw}
+header .boton{font-size:13px;padding:.85em 1em;gap:.45em;margin-right:1vw}
+.portada,.doble,.bloque{grid-template-columns:100%}
+.texto,#equipo .texto,.bloque{padding:11vw 6%}
+.portada .texto{padding-block:9vw}
+h1{font-size:11.5vw}
+.etiqueta{font-size:11px;letter-spacing:.14em}
+.foto{height:82vw}
+.pista{height:72vw}
+.controles{gap:.65em}
+
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+</style>
+</head>
+<body id="inicio">
+<header>
+<a class="marca" href="#inicio"><img src="img/logo.webp" alt="CP">Celeste Pilia</a>
+<nav id="enlaces" aria-label="Principal"><a href="#tratamientos">Tratamientos</a><a href="#equipo">Equipo</a><a href="#consultorio">Consultorio</a><a href="#contacto">Contacto</a></nav>
+<a class="boton" href="#contacto">Pedí un turno <span aria-hidden="true">↗</span></a>
+<button id="menu" aria-label="Menú principal" aria-expanded="false" aria-controls="enlaces">☰</button>
+</header>
+<main>
+<section class="portada">
+<div class="texto">
+<span class="etiqueta">Odontología · Medicina estética · Nutrición</span>
+<h1>El arte de<br><i>cuidarte.</i></h1>
+<p>Un espacio donde la salud, la estética y el bienestar se encuentran. Descubrí una atención pensada para vos.</p>
+<div class="acciones"><a class="boton" href="#tratamientos">Ver tratamientos <span aria-hidden="true">↓</span></a><a href="#equipo">Conocé al equipo</a></div>
+</div>
+<div class="foto"><img src="img/portada.webp" alt="Profesional de CP Clinic sonriendo" fetchpriority="high"></div>
+</section>
+<div class="areas"><a href="#general">Odontología</a><a href="#estetica">Medicina estética</a><a href="#nutricion">Nutrición</a></div>
+<section class="bloque" id="tratamientos">
+<div><span class="etiqueta">Tratamientos</span><h2>¿Qué te gustaría<br><i>consultar?</i></h2>
+<p>Elegí un tratamiento para saber más y pedir un turno.</p></div>
+<div>
+<details id="general">
+  <summary>Odontología general</summary>
+  <p>Para una primera visita, un control de rutina o una consulta puntual sobre tu sonrisa.</p><a href="#contacto" data-service="general">Consultar por un turno ↗</a>
+</details>
+<details id="implantes">
+  <summary>Consulta de implantes</summary>
+  <p>Conversá con el especialista sobre las opciones para reemplazar una o más piezas dentales.</p><a href="#contacto" data-service="implantes">Consultar por un turno ↗</a>
+</details>
+<details id="protesis">
+  <summary>Consulta de prótesis</summary>
+  <p>Consultá por una prótesis nueva o por el ajuste de la que ya usás.</p><a href="#contacto" data-service="protesis">Consultar por un turno ↗</a>
+</details>
+<details id="alineadores">
+  <summary>Control de alineadores</summary>
+  <p>Si ya usás alineadores, coordiná una visita para revisar tu progreso y los próximos pasos.</p><a href="#contacto" data-service="alineadores">Consultar por un turno ↗</a>
+</details>
+<details id="estetica">
+  <summary>Medicina estética</summary>
+  <p>Contanos qué te gustaría cuidar de tu piel y conocé las opciones disponibles en consulta.</p><a href="#contacto" data-service="estetica">Consultar por un turno ↗</a>
+</details>
+<details id="nutricion">
+  <summary>Nutrición</summary>
+  <p>Conversá sobre tus hábitos de alimentación y tus objetivos en una consulta de nutrición.</p><a href="#contacto" data-service="nutricion">Consultar por un turno ↗</a>
+</details></div>
+</section>
+<section id="equipo" class="doble">
+<div class="texto"><span class="etiqueta">El equipo</span><h2>Quiénes te<br><i>acompañan</i></h2>
+<h3>Odontología</h3>
+<p>Contamos con especialistas en ortodoncia y ortopedia maxilar, alineadores invisibles, implantología oral, rehabilitación oral, endodoncia y odontopediatría.</p>
+<h3>Medicina estética</h3>
+<p>Nuestro equipo ofrece tratamientos de medicina regenerativa con PRF y PRP, bioestimuladores, toxina botulínica y mesoterapia facial y capilar.</p>
+<h3>Nutrición</h3>
+<p>El equipo también incluye a un profesional con título de Lic. en Nutrición.</p>
+<a href="#contacto">Consultá con recepción ↗</a></div>
+<img class="grupo" src="img/equipo.webp" alt="Seis integrantes del equipo de CP Clinic" loading="lazy" width="1600" height="1067">
+</section>
+<section class="bloque" id="consultorio">
+<div><span class="etiqueta">El consultorio</span><h2>Te esperamos en<br><i>San Vicente.</i></h2>
+<p>Av. 25 de Mayo 69, Locales 10 y 11, Casa Rau, B1865 San Vicente, Provincia de Buenos Aires.</p><p><strong>Lunes a viernes de 08:30 a 19:00.</strong></p><p><a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%2025%20de%20Mayo%2069%2C%20Locales%2010%20y%2011%2C%20Casa%20Rau%2C%20B1865%20San%20Vicente%2C%20Provincia%20de%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener noreferrer">Ver en Google Maps ↗</a></p></div>
+<div>
+<details open><summary>¿Cómo pido mi primer turno?</summary><p>Elegí el motivo de tu visita y contanos qué días te quedan cómodos. Si tenés dudas sobre qué consulta elegir, recepción te puede orientar.</p><a href="#contacto">Prepará tu consulta ↓</a></details>
+<details><summary>¿Dónde queda la clínica?</summary><p>Nos encontrás en los locales 10 y 11 de Casa Rau, sobre Av. 25 de Mayo 69, San Vicente.</p><a href="#contacto" data-service="ubicacion">Pedir indicaciones por WhatsApp ↗</a></details>
+<details><summary>¿Cómo sé si mi turno está confirmado?</summary><p>Tu turno queda confirmado cuando recepción te indica el día y la hora de tu visita.</p></details>
+</div>
+<div class="espacios" role="region" aria-roledescription="carrusel" aria-label="Fotos de la clínica">
+<div class="pista" id="galeria"><img width="1600" height="1200" alt="Recepción de CP Clinic vista desde la entrada" loading="lazy" decoding="async" src="img/clinica-01.webp">
+<img width="960" height="1280" alt="Cartel de Casa Rau en el jardín de entrada" loading="lazy" decoding="async" src="img/clinica-02.webp">
+<img width="1067" height="1600" alt="Acceso por el pasillo de Casa Rau" loading="lazy" decoding="async" src="img/clinica-03.webp">
+<img width="1067" height="1600" alt="Puerta de la clínica y cartel de Casa Rau" loading="lazy" decoding="async" src="img/clinica-04.webp">
+<img width="1280" height="960" alt="Vista de la sala de espera y la recepción" loading="lazy" decoding="async" src="img/clinica-05.webp">
+<img width="1067" height="1600" alt="Sillones de la sala de espera" loading="lazy" decoding="async" src="img/clinica-06.webp">
+<img width="1600" height="1067" alt="Entrada al consultorio 1" loading="lazy" decoding="async" src="img/clinica-07.webp">
+<img width="1600" height="1200" alt="Consultorio odontológico con vista al patio" loading="lazy" decoding="async" src="img/clinica-08.webp">
+<img width="1600" height="1067" alt="Sillón odontológico y lámpara del consultorio" loading="lazy" decoding="async" src="img/clinica-09.webp">
+<img width="1600" height="1067" alt="Detalle del instrumental odontológico" loading="lazy" decoding="async" src="img/clinica-10.webp">
+<img width="1600" height="1200" alt="Consultorio con camilla, escritorio y espejo circular" loading="lazy" decoding="async" src="img/clinica-11.webp">
+<img width="1067" height="1600" alt="Tarjetas de Celeste Pilia" loading="lazy" decoding="async" src="img/clinica-12.webp">
+<img width="1067" height="1600" alt="Detalle del logo de la clínica" loading="lazy" decoding="async" src="img/clinica-13.webp"></div>
+<div class="controles">
+<button id="anterior" aria-label="Foto anterior">←</button>
+<span id="indice"></span>
+<button id="siguiente" aria-label="Foto siguiente">→</button>
+<button id="pausa">Pausar</button>
+</div>
+</div></section>
+<section id="contacto" class="bloque">
+<div><span class="etiqueta">Contacto y turnos</span><h2>Hablemos de<br><i>tu visita.</i></h2><p>Lunes a viernes de 08:30 a 19:00.<br>WhatsApp <a href="https://wa.me/5492223504853" target="_blank" rel="noopener noreferrer">2223 504853</a></p><p>Revisá tu mensaje y envialo desde WhatsApp. Recepción te confirmará el día y la hora.</p></div>
+<div>
+<label for="servicio">Motivo de tu consulta</label>
+<select id="servicio"><option value="">Necesito orientación</option><option value="general">Odontología general</option><option value="implantes">Consulta de implantes</option><option value="protesis">Consulta de prótesis</option><option value="alineadores">Control de alineadores</option><option value="estetica">Medicina estética</option><option value="nutricion">Nutrición</option><option value="ubicacion">Ubicación y horarios</option></select>
+<label for="mensaje">Tu mensaje</label>
+<textarea rows="4" id="mensaje"></textarea>
+<div class="acciones"><a class="boton" id="wa" href="https://wa.me/5492223504853" target="_blank" rel="noopener noreferrer">Abrir WhatsApp <span aria-hidden="true">↗</span></a>
+<button id="copiar" style="border:0;background:transparent;text-decoration:underline;cursor:pointer">Copiar mensaje</button></div>
+<p role="status" id="estado"></p>
+</div></section>
+<section id="redes" aria-labelledby="titulo-redes">
+<h2 id="titulo-redes">Nuestras <i>redes sociales</i></h2>
+<div class="enlaces-sociales">
+<a href="https://www.instagram.com/celestepilia.clinic/" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.2" r="1.3" fill="currentColor" stroke="none"/>
+</svg>Instagram</a>
+<a href="https://www.facebook.com/profile.php?id=61577073701369" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+<path d="M23 12a11 11 0 1 0-12.72 10.87v-7.69H7.49V12h2.79V9.58c0-2.76 1.64-4.29 4.16-4.29 1.2 0 2.46.22 2.46.22v2.7h-1.39c-1.37 0-1.79.85-1.79 1.72V12h3.05l-.49 3.18h-2.56v7.69A11 11 0 0 0 23 12Z"/>
+</svg>Facebook</a>
+</div>
+</section>
+</main>
+<footer><a class="marca" href="#inicio"><img src="img/logo.webp" alt="CP">Celeste Pilia</a><span>CP Clinic · San Vicente, Buenos Aires</span><a href="#inicio">Volver arriba ↑</a></footer>
+<script>
+const buscar = id => document.getElementById(id);
+const menu = buscar('menu'), enlaces = buscar('enlaces'), servicio = buscar('servicio');
+const mensaje = buscar('mensaje'), estado = buscar('estado');
+function mostrarMenu(abierto){
+  menu.setAttribute('aria-expanded',String(abierto));
+  menu.textContent = abierto ? '×' : '☰';
+  enlaces.classList.toggle('abierto',abierto);
+}
+menu.onclick = () => mostrarMenu(!enlaces.classList.contains('abierto'));
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape' && enlaces.classList.contains('abierto')){mostrarMenu(false);menu.focus()}
+});
+function preparar(){
+  const motivo = servicio.selectedOptions[0].textContent.toLowerCase();
+  mensaje.value = servicio.value==='ubicacion'
+    ? '¡Hola, CP Clinic! ¿Me indican cómo llegar a los locales 10 y 11 de Casa Rau?'
+    : servicio.value ? '¡Hola, CP Clinic! Quisiera pedir un turno para ' + motivo + '. ¿Qué días y horarios tienen disponibles?'
+    : '¡Hola, CP Clinic! Quisiera coordinar una primera visita. ¿Me ayudan a elegir qué consulta pedir?';
+  actualizarEnlace();
+}
+servicio.onchange=preparar;
+const wa=buscar('wa');
+const destinoWhatsApp=wa.href;
+function actualizarEnlace(){
+  wa.href=destinoWhatsApp+'?text='+encodeURIComponent(mensaje.value.trim());
+  estado.textContent='';
+}
+mensaje.oninput=actualizarEnlace;
+preparar();
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=()=>{
+  mostrarMenu(false);
+  const destino=buscar(a.hash.slice(1));
+  if(destino.tagName==='DETAILS') destino.open=true;
+  if(a.dataset.service){servicio.value=a.dataset.service;preparar()}
+});
+buscar('copiar').onclick=async()=>{
+  if(!mensaje.value.trim()){estado.textContent='Escribí un mensaje para copiar.';mensaje.focus();return}
+  try{
+    await navigator.clipboard.writeText(mensaje.value);
+    estado.textContent='Mensaje copiado. Pegalo en el chat de recepción para enviarlo.';
+  }catch{
+    mensaje.focus();mensaje.select();
+    estado.textContent='Usá la opción Copiar de tu dispositivo para copiar el texto seleccionado.';
+  }
+};
+</script>
+<script>
+(()=>{
+  const pista=document.getElementById('galeria');
+  const fotos=[...pista.children], total=fotos.length;
+  const pausa=document.getElementById('pausa');
+  const indice=document.getElementById('indice');
+  const movimiento=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let actual=0, timer, auto=!movimiento.matches, inicio;
+  const circular=n=>(n+total)%total;
+  const previas=new Map();
+  function mostrar(){
+    const centro=fotos[actual];
+    const posiciones=new Map([[centro,0]]);
+    for(const lado of [-1,1]){
+      let borde=centro.offsetWidth/2;
+      for(let paso=1;paso<=Math.floor(total/2);paso++){
+        const foto=fotos[circular(actual+lado*paso)];
+        const mitad=foto.offsetWidth/2;
+        posiciones.set(foto,lado*(borde+14+mitad));
+        borde+=14+2*mitad;
+      }
+    }
+    for(const [foto,x] of posiciones){
+      // Reubicar fuera de vista las fotos que pasan de un extremo al otro.
+      const anterior=previas.get(foto);
+      foto.style.transition=anterior*x<0?'none':'';
+      previas.set(foto,x);
+      foto.style.transform='translateX(calc(-50% + '+x+'px))';
+      foto.style.opacity=foto===centro?'1':'.56';
+      foto.setAttribute('aria-hidden',String(foto!==centro));
+    }
+    indice.textContent=(actual+1)+' / '+total;
+  }
+  function programar(){
+    clearInterval(timer);
+    pausa.textContent=auto?'Pausar':'Reanudar';
+    if(auto && !document.hidden) timer=setInterval(()=>avanzar(1),4500);
+  }
+  function avanzar(paso){
+    actual=circular(actual+paso);
+    mostrar();
+  }
+  function manual(paso){avanzar(paso);programar()}
+  document.getElementById('anterior').onclick=()=>manual(-1);
+  document.getElementById('siguiente').onclick=()=>manual(1);
+  pausa.onclick=()=>{auto=!auto;programar()};
+  pista.ontouchstart=e=>{inicio=e.touches.length===1?e.touches[0].clientX:null};
+  pista.ontouchend=e=>{
+    if(inicio===null)return;
+    const dx=inicio-e.changedTouches[0].clientX;
+    if(Math.abs(dx)>45)manual(Math.sign(dx));
+    inicio=null;
+  };
+  document.addEventListener('visibilitychange',programar);
+  movimiento.addEventListener('change',()=>{auto=!movimiento.matches;programar()});
+  new ResizeObserver(mostrar).observe(pista);
+  mostrar();
+  requestAnimationFrame(()=>pista.classList.add('animada'));
+  programar();
+})();
+</script>
+</body>
+</html>
